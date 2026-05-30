@@ -3,9 +3,15 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![PM2](https://img.shields.io/badge/PM2-Process%20Manager-2B037A?style=flat-square&logo=pm2&logoColor=white)](https://pm2.keymetrics.io)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?style=flat-square)](LICENSE)
 
 > *Audit the flow. Never predict the price.*
+
+---
+
+## 🛑 Non-Commercial Use Only
+
+This project is licensed under **CC BY-NC 4.0**. You are free to share and adapt the material for personal, educational, or research purposes, but you **MAY NOT** use the material for commercial purposes, including but not limited to selling access to the signals, using it within a paid trading firm, or rebranding it as a commercial product.
 
 ---
 
