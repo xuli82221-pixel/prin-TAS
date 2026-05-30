@@ -1,0 +1,52 @@
+{
+  "_comment": "Proxy configuration template. Fill with your node information.",
+  "log": {
+    "loglevel": "warning"
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      },
+      "tag": "socks"
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "YOUR_SERVER_IP",
+            "method": "YOUR_ENCRYPTION_METHOD",
+            "password": "YOUR_PASSWORD",
+            "port": 8888
+          }
+        ]
+      },
+      "tag": "proxy"
+    },
+    {
+      "protocol": "freedom",
+      "tag": "direct"
+    }
+  ],
+  "routing": {
+    "rules": [
+      {
+        "domain": ["geosite:google"],
+        "outboundTag": "proxy",
+        "type": "field"
+      },
+      {
+        "outboundTag": "direct",
+        "ip": ["0.0.0.0/0"],
+        "type": "field"
+      }
+    ]
+  }
+}
